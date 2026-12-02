@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Arthur JEANNE</title>
+<meta name="description" content="My AI projects: GlassPINN, Traversal-AI, Oracle, local RAG, reinforcement learning…">
+<link rel="alternate" hreflang="en" href="projects.html">
+<link rel="alternate" hreflang="fr" href="../fr/projects.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/script.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-name" href="index.html">Arthur JEANNE</a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="education.html">Education</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="competitions.html">Competitions</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="ai-club.html">AI Club</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="interests.html">Interests</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="nav-gh" href="https://github.com/GradIAnt-42" aria-label="My GitHub profile"><img class="logo" src="../assets/images/logos/github.svg" alt=""></a>
+      <a class="lang-switch" href="../fr/projects.html" hreflang="fr" lang="fr" aria-label="Lire cette page en français"><img class="logo flag" src="../assets/images/logos/flag-fr.svg" alt="">FR</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="block" id="key-projects">
+    <div class="wrap">
+      <h1>Key projects</h1>
+      <p class="block-intro">The three projects that best represent me: understanding a model by rebuilding it.</p>
+      <div class="projects projects-3">
+        <article class="project featured-card" id="glasspinn">
+          <p class="project-date">2025 to 2026</p>
+          <h3>GlassPINN</h3>
+          <p class="project-sub">Physics-informed neural networks, in NumPy</p>
+          <p>A <strong>PINN library written in NumPy, without automatic differentiation</strong>: I derived by hand the <strong>first- to third-order gradients</strong> of a deep network to solve differential equations.</p><p><strong>Validated against PyTorch on 40 equations</strong> (agreement within 10<sup>-13</sup>), with Adam, L-BFGS and adaptive sampling. Documented in a detailed <strong>project report</strong> (December 2026).</p>
+          <ul class="tags"><li>NumPy</li><li>PINN</li><li>Differential equations</li><li>Research</li></ul>
+          <p class="repo"><a href="https://github.com/GradIAnt-42/glass-pinn"><img class="logo" src="../assets/images/logos/github-gold.svg" alt="">View the code on GitHub</a></p>
+        </article>
+        <article class="project featured-card" id="traversal">
+          <p class="project-date">October 2026</p>
+          <h3>Traversal-AI</h3>
+          <p class="project-sub">Strategy-game AI in Rust</p><figure class="photo project-photo"><a href="../assets/images/projects/traversal_3d.png"><img src="../assets/images/projects/traversal_3d.png" alt="A 3D game of Traversal against the alpha-beta AI" loading="lazy"></a><figcaption>The 3D view, playing the alpha-beta AI</figcaption></figure>
+          <p>The Traversal board game rewritten in <strong>Rust</strong>: a rules engine checked against the official server, online play, and terminal and 3D views.</p><p>AIs of increasing strength, up to an <strong>AlphaZero written by hand</strong> (network, backpropagation, Adam, MCTS), trained for about <strong>73 h of self-play</strong> until it beats alpha-beta search, rated with <strong>Elo</strong>.</p>
+          <ul class="tags"><li>Rust</li><li>AlphaZero</li><li>MCTS</li><li>Bevy</li></ul>
+          
+        </article>
+        <article class="project featured-card" id="oracle">
+          <p class="project-date">June 2026</p>
+          <h3>Oracle</h3>
+          <p class="project-sub">AI-assisted formal proofs</p>
+          <p>A <strong>multi-agent system</strong> (Claude Code) to explore <strong>Erdős problems</strong>: literature review, conjectures and <strong>proofs verified in Lean 4</strong> with Mathlib.</p><p>Safeguards rule out “false victories”. The architecture is built; calibration and first proof attempts are next.</p>
+          <ul class="tags"><li>Lean 4</li><li>Mathlib</li><li>Multi-agent</li></ul>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="other-projects">
+    <div class="wrap">
+      <h2>Other projects</h2>
+      <div class="projects">
+        <article class="project" id="traitement-doqment">
+          <p class="project-date">May to July 2026</p>
+          <h3>TrAItement-DoQment</h3>
+          <p class="project-sub">AI document management</p>
+          <p>An <strong>offline RAG</strong> that answers questions about PDFs and images and <strong>highlights the exact region</strong> the answer comes from, in line with Québec's privacy law (Law 25).</p><p>Compares OCR with direct reading by a <strong>vision model</strong> (Qwen2.5-VL), evaluated on the SROIE receipts dataset.</p>
+          <ul class="tags"><li>RAG</li><li>Ollama</li><li>Vision</li><li>Streamlit</li></ul>
+          
+        </article>
+        <article class="project" id="panacea">
+          <p class="project-date">May 2026</p>
+          <h3>Panacea</h3>
+          <p class="project-sub">French grammar checker</p>
+          <p>Compares three approaches: <strong>rules, BiLSTM and mT5</strong>. I built the <strong>rule-based pipeline</strong> (Levenshtein distance, agreement rules, LanguageTool).</p>
+          <ul class="tags"><li>NLP</li><li>BiLSTM</li><li>mT5</li></ul>
+          
+        </article>
+        <article class="project" id="tron-ai">
+          <p class="project-date">December 2025</p>
+          <h3>Tron-AI</h3>
+          <p class="project-sub">Deep reinforcement learning</p><div class="project-photos"><figure class="photo project-photo"><a href="../assets/images/projects/tron-ai_game.png"><img src="../assets/images/projects/tron-ai_game.png" alt="A three-player game of Tron" loading="lazy"></a><figcaption>A three-player game</figcaption></figure><figure class="photo project-photo"><a href="../assets/images/projects/tron-ai_territory.png"><img src="../assets/images/projects/tron-ai_territory.png" alt="The same game showing each player's territory" loading="lazy"></a><figcaption>With each player's territory</figcaption></figure></div>
+          <p>A <strong>DQN</strong> agent that learns Tron with 2 to 5 players (Double DQN, Dueling DQN, Rainbow), compared with a <strong>Negamax</strong> AI and a supervised agent in an evaluation arena.</p>
+          <ul class="tags"><li>DQN</li><li>Reinforcement learning</li><li>Python</li></ul>
+          <p class="repo"><a href="https://github.com/GradIAnt-42/tron-ai"><img class="logo" src="../assets/images/logos/github-gold.svg" alt="">View the code on GitHub</a></p>
+        </article>
+        <article class="project" id="dungeon-ai">
+          <p class="project-date">2025</p>
+          <h3>Dungeon AI</h3>
+          <p class="project-sub">Generative dungeon master</p>
+          <p>A terminal game run by a <strong>local LLM</strong> (Ollama), with agents for storytelling and inventory, and <strong>Stable Diffusion XL</strong> images turned into ASCII art.</p>
+          <ul class="tags"><li>LLM</li><li>Agents</li><li>Stable Diffusion</li></ul>
+          
+        </article>
+        <article class="project" id="ascii-converter">
+          <p class="project-date">June to September 2025</p>
+          <h3>ASCII-Converter</h3>
+          <p class="project-sub">Image processing</p>
+          <p>Turns images, GIFs and videos into <strong>ASCII art</strong>, with character palettes ranked by <strong>perceived brightness</strong>.</p>
+          <ul class="tags"><li>Python</li><li>Image processing</li></ul>
+          
+        </article>
+        <article class="project" id="alphazero">
+          <p class="project-date">2024 to 2025</p>
+          <h3>AlphaZero</h3>
+          <p class="project-sub">Tic-tac-toe and chess</p>
+          <p><strong>AlphaZero</strong> implemented directly from <strong>Google DeepMind's papers</strong>.</p>
+          <ul class="tags"><li>AlphaZero</li><li>MCTS</li><li>Python</li></ul>
+          
+        </article>
+        <article class="project" id="waste-classification">
+          <p class="project-date">2023 to 2024</p>
+          <h3>Waste classification</h3>
+          <p class="project-sub">Computer vision</p>
+          <p>A waste image classifier in <strong>TensorFlow</strong>, trained on data collected by <strong>web scraping</strong>.</p>
+          <ul class="tags"><li>TensorFlow</li><li>Vision</li><li>Web scraping</li></ul>
+          
+        </article>
+        <article class="project" id="weather">
+          <p class="project-date">2022 to 2023</p>
+          <h3>Weather forecasting model</h3>
+          <p class="project-sub">Time series</p>
+          <p>Weather forecasting with <strong>RNNs and LSTMs reimplemented in Python</strong>.</p>
+          <ul class="tags"><li>RNN</li><li>LSTM</li><li>Python</li></ul>
+          
+        </article>
+        <article class="project project-wide" id="fire-detection">
+          <p class="project-date">2021 to 2022</p>
+          <h3>Fire detection</h3>
+          <p class="project-sub">Computer vision</p>
+          <p>A <strong>CNN built from scratch</strong> that detects smoke and fire in images.</p>
+          <ul class="tags"><li>CNN</li><li>Vision</li></ul>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner"><span>Arthur JEANNE, 2026</span><a href="https://github.com/GradIAnt-42"><img class="logo" src="../assets/images/logos/github-muted.svg" alt="">GitHub</a></div>
+</footer>
+</body>
+</html>

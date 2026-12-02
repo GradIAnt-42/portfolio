@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets | Arthur JEANNE</title>
+<meta name="description" content="Mes projets en IA : GlassPINN, Traversal-AI, Oracle, RAG local, apprentissage par renforcement…">
+<link rel="alternate" hreflang="en" href="../en/projects.html">
+<link rel="alternate" hreflang="fr" href="projects.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/script.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-name" href="index.html">Arthur JEANNE</a>
+    <nav aria-label="Rubriques">
+      <ul class="nav-links">
+        <li><a href="education.html">Formation</a></li>
+        <li><a href="experience.html">Expériences</a></li>
+        <li><a href="competitions.html">Compétitions</a></li>
+        <li><a href="projects.html" aria-current="page">Projets</a></li>
+        <li><a href="ai-club.html">Club IA</a></li>
+        <li><a href="skills.html">Compétences</a></li>
+        <li><a href="interests.html">Centres d'intérêt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="nav-gh" href="https://github.com/GradIAnt-42" aria-label="Mon profil GitHub"><img class="logo" src="../assets/images/logos/github.svg" alt=""></a>
+      <a class="lang-switch" href="../en/projects.html" hreflang="en" lang="en" aria-label="Read this page in English"><img class="logo flag" src="../assets/images/logos/flag-en.svg" alt="">EN</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="block" id="key-projects">
+    <div class="wrap">
+      <h1>Projets phares</h1>
+      <p class="block-intro">Les trois projets qui me représentent le mieux : comprendre un modèle en le reconstruisant.</p>
+      <div class="projects projects-3">
+        <article class="project featured-card" id="glasspinn">
+          <p class="project-date">2025 à 2026</p>
+          <h3>GlassPINN</h3>
+          <p class="project-sub">Réseaux de neurones informés par la physique, en NumPy</p>
+          <p>Une bibliothèque de <strong>PINN écrite en NumPy, sans différentiation automatique</strong> : j'ai dérivé à la main les <strong>gradients d'ordre 1 à 3</strong> d'un réseau profond pour résoudre des équations différentielles.</p><p><strong>Validée contre PyTorch sur 40 équations</strong> (écarts de l'ordre de 10<sup>-13</sup>), avec Adam, L-BFGS et échantillonnage adaptatif. Documentée dans un <strong>rapport de projet</strong> (décembre 2026).</p>
+          <ul class="tags"><li>NumPy</li><li>PINN</li><li>Équations différentielles</li><li>Recherche</li></ul>
+          <p class="repo"><a href="https://github.com/GradIAnt-42/glass-pinn"><img class="logo" src="../assets/images/logos/github-gold.svg" alt="">Voir le code sur GitHub</a></p>
+        </article>
+        <article class="project featured-card" id="traversal">
+          <p class="project-date">Octobre 2026</p>
+          <h3>Traversal-AI</h3>
+          <p class="project-sub">IA de jeu de stratégie en Rust</p><figure class="photo project-photo"><a href="../assets/images/projects/traversal_3d.png"><img src="../assets/images/projects/traversal_3d.png" alt="Partie de Traversal en 3D contre l'IA alpha-bêta" loading="lazy"></a><figcaption>L'affichage 3D, face à l'IA alpha-bêta</figcaption></figure>
+          <p>Le jeu de plateau Traversal réécrit en <strong>Rust</strong> : moteur de règles vérifié contre le serveur officiel, jeu en ligne, affichage en terminal et en 3D.</p><p>Des IA de difficulté croissante jusqu'à un <strong>AlphaZero codé à la main</strong> (réseau, rétropropagation, Adam, MCTS), entraîné environ <strong>73 h par auto-jeu</strong> jusqu'à battre l'alpha-bêta, avec un <strong>classement Elo</strong>.</p>
+          <ul class="tags"><li>Rust</li><li>AlphaZero</li><li>MCTS</li><li>Bevy</li></ul>
+          
+        </article>
+        <article class="project featured-card" id="oracle">
+          <p class="project-date">Juin 2026</p>
+          <h3>Oracle</h3>
+          <p class="project-sub">Preuves formelles assistées par IA</p>
+          <p>Un <strong>système multi-agents</strong> (Claude Code) qui explore des <strong>problèmes d'Erdős</strong> : revue de littérature, hypothèses et <strong>preuves vérifiées en Lean 4</strong> avec Mathlib.</p><p>Des garde-fous écartent les « fausses victoires ». L'architecture est construite ; la calibration et les premières preuves sont la prochaine étape.</p>
+          <ul class="tags"><li>Lean 4</li><li>Mathlib</li><li>Multi-agents</li></ul>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="other-projects">
+    <div class="wrap">
+      <h2>Autres projets</h2>
+      <div class="projects">
+        <article class="project" id="traitement-doqment">
+          <p class="project-date">Mai à juillet 2026</p>
+          <h3>TrAItement-DoQment</h3>
+          <p class="project-sub">Gestion documentaire par IA</p>
+          <p>Un <strong>RAG local</strong> qui répond à des questions sur des PDF et des images et <strong>pointe la zone exacte</strong> d'où vient la réponse, dans le respect de la Loi 25 du Québec.</p><p>Compare l'OCR et la lecture directe par un <strong>modèle de vision</strong> (Qwen2.5-VL), évalués sur le jeu de reçus SROIE.</p>
+          <ul class="tags"><li>RAG</li><li>Ollama</li><li>Vision</li><li>Streamlit</li></ul>
+          
+        </article>
+        <article class="project" id="panacea">
+          <p class="project-date">Mai 2026</p>
+          <h3>Panacea</h3>
+          <p class="project-sub">Correcteur grammatical du français</p>
+          <p>Compare trois approches : <strong>règles, BiLSTM et mT5</strong>. J'ai développé le <strong>pipeline à base de règles</strong> (distance de Levenshtein, accords, LanguageTool).</p>
+          <ul class="tags"><li>NLP</li><li>BiLSTM</li><li>mT5</li></ul>
+          
+        </article>
+        <article class="project" id="tron-ai">
+          <p class="project-date">Décembre 2025</p>
+          <h3>Tron-AI</h3>
+          <p class="project-sub">Apprentissage par renforcement profond</p><div class="project-photos"><figure class="photo project-photo"><a href="../assets/images/projects/tron-ai_game.png"><img src="../assets/images/projects/tron-ai_game.png" alt="Partie de Tron à trois joueurs" loading="lazy"></a><figcaption>Une partie à trois joueurs</figcaption></figure><figure class="photo project-photo"><a href="../assets/images/projects/tron-ai_territory.png"><img src="../assets/images/projects/tron-ai_territory.png" alt="La même partie avec les territoires de chaque joueur" loading="lazy"></a><figcaption>Avec les territoires de chaque joueur</figcaption></figure></div>
+          <p>Un agent <strong>DQN</strong> qui apprend Tron de 2 à 5 joueurs (Double DQN, Dueling DQN, Rainbow), comparé à une IA <strong>Negamax</strong> et à un agent supervisé dans une arène d'évaluation.</p>
+          <ul class="tags"><li>DQN</li><li>Renforcement</li><li>Python</li></ul>
+          <p class="repo"><a href="https://github.com/GradIAnt-42/tron-ai"><img class="logo" src="../assets/images/logos/github-gold.svg" alt="">Voir le code sur GitHub</a></p>
+        </article>
+        <article class="project" id="dungeon-ai">
+          <p class="project-date">2025</p>
+          <h3>Dungeon AI</h3>
+          <p class="project-sub">Maître de donjon génératif</p>
+          <p>Un jeu en terminal mené par un <strong>LLM local</strong> (Ollama), avec des agents pour la narration et l'inventaire, et des images <strong>Stable Diffusion XL</strong> converties en ASCII art.</p>
+          <ul class="tags"><li>LLM</li><li>Agents</li><li>Stable Diffusion</li></ul>
+          
+        </article>
+        <article class="project" id="ascii-converter">
+          <p class="project-date">Juin à septembre 2025</p>
+          <h3>ASCII-Converter</h3>
+          <p class="project-sub">Traitement d'image</p>
+          <p>Convertit images, GIF et vidéos en <strong>ASCII art</strong>, avec des palettes de caractères générées selon leur <strong>luminosité perçue</strong>.</p>
+          <ul class="tags"><li>Python</li><li>Traitement d'image</li></ul>
+          
+        </article>
+        <article class="project" id="alphazero">
+          <p class="project-date">2024 à 2025</p>
+          <h3>AlphaZero</h3>
+          <p class="project-sub">Tic-Tac-Toe et échecs</p>
+          <p><strong>AlphaZero</strong> implémenté directement à partir des <strong>articles de Google DeepMind</strong>.</p>
+          <ul class="tags"><li>AlphaZero</li><li>MCTS</li><li>Python</li></ul>
+          
+        </article>
+        <article class="project" id="waste-classification">
+          <p class="project-date">2023 à 2024</p>
+          <h3>Classification des déchets</h3>
+          <p class="project-sub">Vision par ordinateur</p>
+          <p>Un classifieur d'images de déchets en <strong>TensorFlow</strong>, entraîné sur des données collectées par <strong>web scraping</strong>.</p>
+          <ul class="tags"><li>TensorFlow</li><li>Vision</li><li>Web scraping</li></ul>
+          
+        </article>
+        <article class="project" id="weather">
+          <p class="project-date">2022 à 2023</p>
+          <h3>Modèle prédictif de météo</h3>
+          <p class="project-sub">Séries temporelles</p>
+          <p>Prévision météorologique par <strong>RNN et LSTM réimplémentés en Python</strong>.</p>
+          <ul class="tags"><li>RNN</li><li>LSTM</li><li>Python</li></ul>
+          
+        </article>
+        <article class="project project-wide" id="fire-detection">
+          <p class="project-date">2021 à 2022</p>
+          <h3>Détection d'incendie</h3>
+          <p class="project-sub">Vision par ordinateur</p>
+          <p>Un <strong>CNN développé à partir de zéro</strong> qui détecte la fumée et les incendies sur des images.</p>
+          <ul class="tags"><li>CNN</li><li>Vision</li></ul>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner"><span>Arthur JEANNE, 2026</span><a href="https://github.com/GradIAnt-42"><img class="logo" src="../assets/images/logos/github-muted.svg" alt="">GitHub</a></div>
+</footer>
+</body>
+</html>
